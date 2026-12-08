@@ -21,7 +21,7 @@ The rules, phases and dice tables come from SAAB's board game. The bookkeeping i
 &nbsp;·&nbsp;
 <a href="#a-first-turn">How to play</a>
 &nbsp;·&nbsp;
-<a href="presentation/ROAD2AIR_TECH_PRE_READ.pdf">Tech pre-read (PDF, Swedish)</a>
+<a href="presentation/ROAD2AIR_TECH_PRE_READ_EN.pdf">Tech pre-read (PDF)</a> (<a href="presentation/ROAD2AIR_TECH_PRE_READ.pdf">Swedish</a>)
 </p>
 
 <p>
@@ -231,7 +231,7 @@ src/context/       GameProvider and the useGame() hook
 src/pages/         dashboard, ATO, map, aircraft, after-action review
 src/components/    the base view, the roll dialogs, the ATO editor and timeline, panels
 src/types/game.ts  every type in the game, in one file
-presentation/      the tech pre-read for SAAB (PDF and PowerPoint, Swedish)
+presentation/      the tech pre-read for SAAB (PDF and PowerPoint, English and Swedish)
 docs/              screenshots and GIFs for this README
 ```
 
