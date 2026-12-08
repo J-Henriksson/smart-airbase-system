@@ -5,6 +5,8 @@
 > *"En källtrogen digitalisering av flygbasbrädspelet med attraktivt och intuitivt gränssnitt, inklusive en fullt spelbar demo samt AI-stöd. Den taktiska kartan är en trevlig bonus som gör spelet mer levande. Spelet känns redan imponerande färdigt med tanke på den korta utvecklingstiden."*
 > — Jury, SAAB Smart Airbase
 
+**[Play it in your browser](https://j-henriksson.github.io/smart-airbase-system/)**
+
 ---
 
 ## What is this?
@@ -66,10 +68,12 @@ All probabilities, durations, and capacities live in `src/data/config/` and can 
 
 ## Getting started
 
+The quickest way is the [live version](https://j-henriksson.github.io/smart-airbase-system/). To run it yourself:
+
 ```sh
 # Clone the repo
-git clone <YOUR_GIT_URL>
-cd <YOUR_PROJECT_NAME>
+git clone https://github.com/J-Henriksson/smart-airbase-system.git
+cd smart-airbase-system
 
 # Install dependencies
 npm install
